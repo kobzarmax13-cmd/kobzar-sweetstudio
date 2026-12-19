@@ -4,7 +4,11 @@
 
 ## Локальний перегляд
 
-Запустіть `python3 -m http.server 8080 --directory public` і відкрийте http://localhost:8080.
+Запустіть `python3 -m http.server 8080 --directory docs` і відкрийте http://localhost:8080.
+
+## GitHub Pages
+
+Settings → Pages → Deploy from a branch → main → /docs → Save.
 
 ## Публікація через Cloudflare Pages
 
@@ -16,11 +20,11 @@
 | Production branch | main |
 | Framework preset | None |
 | Build command | Залишити порожнім |
-| Build output directory | public |
+| Build output directory | docs |
 | Root directory | За замовчуванням |
 
 Після першого розгортання перевірте галерею, форму та посилання на Facebook. Зміни у main автоматично оновлюють сайт після підключення Git.
 
 ## Редагування
 
-Усі публічні файли розташовані в public. Основний текст міститься в index.html, назви тортів і текст запиту в uk-CA.js. Форма готує повідомлення для копіювання. Відвідувач надсилає його через Facebook самостійно.
+Усі публічні файли розташовані в docs. Основний текст міститься в index.html, назви тортів і текст запиту в uk-CA.js. Форма готує повідомлення для копіювання. Відвідувач надсилає його через Facebook самостійно.
