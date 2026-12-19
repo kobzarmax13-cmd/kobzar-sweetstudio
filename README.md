@@ -1,0 +1,26 @@
+# Kobzar SweetStudio
+
+Українськомовна сторінка домашніх тортів на замовлення в Торонто.
+
+## Локальний перегляд
+
+Запустіть `python3 -m http.server 8080 --directory public` і відкрийте http://localhost:8080.
+
+## Публікація через Cloudflare Pages
+
+У Workers & Pages створіть проєкт Pages із GitHub. Надайте Cloudflare доступ лише до цього репозиторію.
+
+| Поле | Значення |
+| --- | --- |
+| Project name | kobzar-sweetstudio |
+| Production branch | main |
+| Framework preset | None |
+| Build command | Залишити порожнім |
+| Build output directory | public |
+| Root directory | За замовчуванням |
+
+Після першого розгортання перевірте галерею, форму та посилання на Facebook. Зміни у main автоматично оновлюють сайт після підключення Git.
+
+## Редагування
+
+Усі публічні файли розташовані в public. Основний текст міститься в index.html, назви тортів і текст запиту в uk-CA.js. Форма готує повідомлення для копіювання. Відвідувач надсилає його через Facebook самостійно.
