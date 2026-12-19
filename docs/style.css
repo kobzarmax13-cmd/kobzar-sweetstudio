@@ -12,9 +12,9 @@ dialog{background:var(--paper);color:inherit;border:none;border-radius:24px;padd
 @media(min-width:701px){.photo{background-size:100% 100%}.top{top:-15px}.bottom{bottom:-13px}}
 @media(max-width:700px){.copy{padding-bottom:min(105vw,555px)}.photo{background-size:100% 100%;mask-image:linear-gradient(transparent,black 6%)}.lead p{max-width:355px;text-wrap:balance}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-header{height:100px}.brand{padding:0}.brand img{width:114px;display:block}@media(max-width:850px){header{height:96px}.brand img{width:90px}}
+.brand{padding:0}.brand img{width:114px;display:block}@media(max-width:850px){header{height:96px}.brand img{width:90px}}
 
-header .brand img{width:156px}
+header{height:126px}header .brand img{width:116px}
 @media(max-width:850px){header{height:80px}header .brand img{width:130px}}
 @media(max-width:480px){header .brand img{width:67px}}
 .facebook{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#713d96;vertical-align:middle;padding:10px 0}
