@@ -24,3 +24,10 @@ header{height:126px}header .brand img{width:116px}
 .about button{vertical-align:middle}
 #result .facebook{display:flex;width:fit-content;margin:10px auto 0}
 @media(max-width:420px){footer{font-size:14px}footer .brand img{width:75px}.about .facebook{margin-left:10px}}
+.languages{display:flex;align-items:center;font-size:13px;font-weight:750}
+.languages a{padding:10px 6px}
+.languages a[aria-current],.languages a:hover{color:#774398;text-decoration:underline;text-underline-offset:5px}
+.languages a+a:before{content:"";position:absolute;height:15px;margin:3px 0 0 -7px;border-left:1px solid #d5c6db}
+@media(min-width:851px) and (max-width:1100px){nav{gap:16px;font-size:14px}header .btn{padding:13px 15px}}
+@media(max-width:850px){.languages{margin-left:auto}header .btn{margin-left:10px}}
+@media(max-width:380px){header .brand img{width:53px}.languages{font-size:12px}header .btn{padding:11px 8px;margin:0 6px}}

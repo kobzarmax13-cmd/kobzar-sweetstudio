@@ -1,16 +1,17 @@
+const cakePath = new URL('assets/cake', document.currentScript.src).href
 const $=s=>document.querySelector(s)
 const torontoDate=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Toronto'})
 const view=$('#viewer'), request=$('#request'), form=$('form'), result=$('#result')
 let current=0
 function show(index){
  current=(index+4)%4
- view.querySelector('img').src='assets/cake'+current+'.webp'
+ view.querySelector('img').src=cakePath+current+'.webp'
  view.querySelector('img').alt=view.querySelector('b').textContent=cakes[current]
  if(!view.open)view.showModal()
 }
 for(const i of [0,2,1,3]){
  const card=document.createElement('button')
- card.innerHTML='<img src="assets/cake'+i+'.webp" alt="">'+cakes[i]
+ card.innerHTML='<img src="'+cakePath+i+'.webp" alt="">'+cakes[i]
  card.onclick=()=>show(i)
  $('.grid').append(card)
  form.design.add(new Option(cakes[i]))
